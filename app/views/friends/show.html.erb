@@ -1,0 +1,14 @@
+<div class="card mb-3">
+  <div class="card-header">
+    <h4>Friend Details</h4>
+  </div>
+  <div class="card-body">
+    <%= render @friend %>
+  </div>
+</div>
+
+<div class="d-flex gap-2">
+  <%= link_to "Edit this friend", edit_friend_path(@friend), class: "btn btn-warning" %>
+  <%= link_to "Back to friends", friends_path, class: "btn btn-secondary" %>
+  <%= button_to "Destroy this friend", @friend, method: :delete, data: { confirm: "Are you sure?" }, class: "btn btn-danger" %>
+</div>
